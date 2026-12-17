@@ -1,7 +1,7 @@
-#Shifra Virtual Assistant
+# Shifra Virtual Assistant
 Shifra is a voice-based virtual assistant built using HTML, CSS, and JavaScript. It uses the Web Speech API to listen to user input and respond with spoken feedback. The assistant can open various websites, tell the time and date, and answer simple questions.
 
-##Features
+## Features
 Voice recognition using Web Speech API
 Speech synthesis for replies
 Opens popular websites like YouTube, Google, LinkedIn, ChatGPT
@@ -9,12 +9,12 @@ Tells the current time and date
 Custom greeting based on time of day
 Beautiful animated UI with custom styling
 
-##Getting Started
+## Getting Started
 Open index.html in your browser.
 Click the microphone icon and start speaking!
 ![image alt](https://github.com/prasadmagdum/Virtual_Assistant/blob/main/Output.png)
 
-##Future Improvements
+## Future Improvements
 Add more commands (weather, news, jokes)
 Support for multiple languages
 Better UI for mobile devices
